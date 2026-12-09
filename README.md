@@ -3,8 +3,63 @@
 A collection of electronics projects I designed in **KiCad**: schematics, PCB layouts, 3D models and, for many of them, Gerber files. I use it to learn by building, and every project here taught me something, including the mistakes. New projects get added as I go.
  
 ![KiCad](https://img.shields.io/badge/KiCad-v10.0-314CB0?style=flat-square)
-![Projects](https://img.shields.io/badge/Projects-46-brightgreen?style=flat-square)
+![Projects](https://img.shields.io/badge/Projects-50-brightgreen?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-Active-blue?style=flat-square)
+ 
+<p>
+  <img src="./docs/wifilora32-3d-front.webp" alt="WiFi LoRa 32 board, front" height="230">
+  <img src="./docs/sim-3d-back.webp" alt="ESP32-S3-SIM7670X-4G board" height="230">
+  <img src="./docs/us-3d-top.webp" alt="Ultrasonic cleaner driver board" height="230">
+</p>
+ 
+**Portfolio website:** [roshan-khatri78.github.io/roshan-pcb-works](https://roshan-khatri78.github.io/roshan-pcb-works/) shows the boards with their 3D views, PCB layers and schematics.
+ 
+---
+ 
+## 🆕 Latest: WiFi LoRa 32
+ 
+[**Open the project folder →**](./WI-FI_LORA32/)
+ 
+An ESP32 and a LoRa radio on one 2-layer board, with a small OLED, USB-C and Li-ion battery charging. I redrew the schematic and routed the board myself.
+ 
+> **This is a design-only project.** The idea follows the open Heltec WiFi LoRa 32 (868-915) reference design. It is not an original circuit, and I have not ordered, built or tested the board yet.
+ 
+<p>
+  <img src="./docs/wifilora32-3d-front.webp" alt="WiFi LoRa 32, 3D front" height="320">
+  <img src="./docs/wifilora32-3d-back.webp" alt="WiFi LoRa 32, 3D back" height="320">
+</p>
+ 
+### What changed from the reference
+ 
+I used an **ESP32-WROOM-32E module** instead of the bare ESP32 chip. The module already has the flash, the crystal and the antenna matching inside, so the schematic needs none of those parts. Everything else I chose myself:
+ 
+| Block | Part |
+|---|---|
+| MCU | ESP32-WROOM-32E module |
+| LoRa radio | RFM95W-868S2 (868 MHz, SMD module) with a TE ANT-868-PW-RA whip antenna |
+| USB to serial | CP2102N, with two MMBT3904 transistors for auto-reset (DTR/RTS) |
+| Power | USB-C (5.1 kΩ CC resistors), AP2112 3.3 V regulator |
+| Battery | MCP73831 Li-ion charger with a JST battery socket |
+| Display | 0.96 inch OLED on I2C |
+| Extra | BOOT and EN buttons, an LED, and a 1x8 header with spare IO pins |
+ 
+**Pin map:** I2C SDA = IO4 and SCL = IO15, LoRa SPI SCK = IO5, MISO = IO19, MOSI = IO27, CS = IO18, IRQ = IO26, RST = IO14, LED = IO25, UART TXD0/RXD0 = IO1/IO3.
+ 
+### Layout notes
+ 
+- Ground is poured on both layers, with stitching vias where two ground areas were not connected.
+- Power traces are wider than signal traces.
+- My first antenna footprint had a second pad that shorted to the first. DRC found it, and I deleted that pad.
+- Final DRC: **0 violations and 0 unconnected items**.
+ 
+### Status
+ 
+- Schematic: ERC clean.
+- PCB: routed, DRC clean.
+- Not ordered, built or tested.
+- <!-- UPDATE this line when you export the Gerbers --> Gerber files will be added when I export them.
+ 
+**Credit:** schematic reference is the open Heltec WiFi LoRa 32 (868-915) design.
  
 ---
  
@@ -74,22 +129,45 @@ The first netlist update gave 47 errors from wrong footprints and missing librar
  
 ---
  
+## 🖼️ Featured boards
+ 
+| | |
+|---|---|
+| [<img src="./docs/us-3d-top.webp" alt="Ultrasonic cleaner" width="260">](./ultrasonic_cleaner/) | **[Ultrasonic Cleaner Driver](./ultrasonic_cleaner/)**<br>A clock, a counter and a 555 timer step the output through five trimmer-set frequencies between 30 and 50 kHz. A divider and four transistors drive the piezo output. Through-hole, 2-layer, 12 to 15 V DC. |
+| [<img src="./docs/sim-3d-back.webp" alt="4G GPS tracker" width="260">](./4G-GPS-Tracker/) | **[ESP32-S3-SIM7670X-4G](./4G-GPS-Tracker/)**<br>A 4-layer 4G GPS tracker redrawn from the Waveshare design. Design only. Details above. |
+| [<img src="./docs/esp-3d-top.webp" alt="ESP32-S3 dev board" width="260">](./ESP32-S3/) | **[ESP32-S3 Development Board](./ESP32-S3/)**<br>A breadboard-friendly ESP32-S3 board with two USB-C ports: one native USB, one through a CH343G USB-UART chip with auto-reset. It also has a 3.3 V regulator, BOOT and RST buttons, an RGB LED and two 22-pin headers. |
+| [<img src="./docs/ard-3d-top.webp" alt="Arduino Uno R3 clone" width="260">](./Arduino%20R3/) | **[Arduino Uno R3 Clone](./Arduino%20R3/)**<br>The Uno R3 redrawn in KiCad: an ATmega328P-PU with an ATmega16U2 for USB, a USB-B port, a DC jack, the standard shield headers and the ICSP pins. The silkscreen carries my name. |
+ 
+---
+ 
 ## 📖 About
  
-The projects here go from simple beginner circuits to a 4-layer board with a 4G modem. Each one reflects real learning, including mistakes, revisions and improvements over time.
+The projects here go from simple beginner circuits to a 4-layer board with a 4G modem. Each one reflects real learning, including mistakes, revisions and improvements over time. My boards come from three places: open-source designs I learn from and rebuild, circuits that clients or users ask for, and my own ideas.
  
 **Skills practiced**
  
 - Schematic capture and symbol assignment, hierarchical multi-sheet schematics
 - Footprint selection and custom footprint and symbol library creation
-- PCB layout, trace routing, copper pours, 4-layer stackups
-- RF trace width for 50 Ω microstrip (calculated)
+- PCB layout, trace routing, copper pours, stitching vias, 4-layer stackups
+- Module-based ESP32 designs, USB-C, USB-UART with auto-reset, Li-ion charging, LDO power
+- LoRa and antenna connections, RF trace width for 50 Ω microstrip (calculated)
 - DRC, ERC and design rules, including command-line DRC
 - Gerber export for fabrication
 - 3D model linking and visualisation
+ 
 ---
  
-## 🗂️ All projects
+## 🧭 How I make a board
+ 
+1. **Find a reference.** I pick an open schematic, a design I like, or a circuit someone asks me for.
+2. **Redraw in KiCad.** I redraw the schematic myself, choose the parts and footprints, and clear every ERC error.
+3. **Lay out the board.** I place the parts, route the traces, pour ground and run DRC until it shows zero violations.
+4. **Check in 3D.** I look at the 3D render, front and back, to catch parts that do not fit or face the wrong way.
+5. **Share it.** The files go to GitHub and LinkedIn, with the schematic, board files and pictures.
+ 
+---
+ 
+## 🗂️ All projects (50)
  
 ### ⚙️ Power conversion and batteries
  
@@ -102,6 +180,7 @@ The projects here go from simple beginner circuits to a 4-layer board with a 4G 
 | [Battery Powered Bench Power Supply](./Battery%20powered%20bench%20power%20supply/) | Bench power supply that runs from batteries |
 | [Li-ion 4S BMS](./Li-ion%204S%20BMS/) | Battery management board for a 4-cell Li-ion pack |
 | [TP4056 Module](./tp4056%20module/) | TP4056 Li-ion battery charger module |
+| [USB PD Adapter](./USB%20PD%20Adapter/) | USB-C power delivery adapter and power meter: asks the charger for 5 to 20 V and shows voltage, current and power on an OLED (CH224K and ATtiny814) |
 | [Multi-rail PDB](./multirail%20PDB/) | 24 V to 12 V, 5 V and 3.3 V buck cascade with a TI eFuse on each rail |
 | [YX850 Power Failure Switching Module](./YX850%20Power%20Failure%20Automatic%20Switching%20Module/) | Automatic switch-over module for power failures |
 | [Mini Inverter](./mini%20inverter/) | DC to AC inverter using IR2153 half-bridge gate drive |
@@ -117,12 +196,15 @@ The projects here go from simple beginner circuits to a 4-layer board with a 4G 
 | [L298 Motor Driver](./L298%20motor%20driver/) | Dual H-bridge driver for two DC motors or one stepper motor |
 | [Dual VNH2SP30 Motor Driver](./Dual%20VNH2SP30%20Motor%20Driver%20Carrier%20MD03A/) | Carrier board for the dual VNH2SP30 high-current motor driver |
 | [Solid-state Relay](./Solid-state%20relay/) | Solid-state relay circuit |
+| [DC Servo Motor Driver](./DC%20Servo%20Motor%20Driver/) | Analog closed-loop servo driver for small brushed DC motors, built around the TLE4209A |
+| [Ultrasonic Cleaner Driver](./ultrasonic_cleaner/) | A 555 timer, a counter and a divider step the piezo drive through five frequencies between 30 and 50 kHz |
  
 ### 📡 Wireless, GNSS and radio
  
 | Project | What it is |
 |---|---|
 | [4G GPS Tracker](./4G-GPS-Tracker/) | **Featured.** 4-layer board with ESP32-S3 and a 4G modem with GNSS |
+| [WiFi LoRa 32](./WI-FI_LORA32/) | **Latest.** ESP32 and LoRa (RFM95W, 868 MHz) board with an OLED, USB-C and Li-ion charging |
 | [Embedded GSM_GPS IoT Controller](./Embedded%20GSM_GPS%20IoT%20Controller/) | IoT controller board with GSM and GPS |
 | [GSM_GPS Embedded Development Board](./GSM_GPS%20Embedded%20Development%20Board/) | Development board with GSM and GPS |
 | [HC-06 Bluetooth Module](./HC-06%20BLUETOOTH%C2%AE%20Module/) | Breakout board for the HC-06 Bluetooth serial module |
@@ -196,7 +278,8 @@ These projects document my learning openly. Some designs have flaws or open poin
  
 ## 📄 License
  
-Unless stated otherwise, the projects here are shared for education and as a portfolio. Designs that are based on other people's work (for example the Waveshare reference design) belong to their original authors, and I credit them in each project.
+Unless stated otherwise, the projects here are shared for education and as a portfolio. Designs that are based on other people's work belong to their original authors, and I credit them in each project. For example: the Waveshare ESP32-S3-SIM7670X-4G design (4G GPS Tracker), the Heltec WiFi LoRa 32 (868-915) design (WiFi LoRa 32), the open-source LoFive design, and the TLE4209A servo driver circuit by Rajkumar Sharma from electronics-lab.com (DC Servo Motor Driver).
  
 Feel free to open an issue or a discussion if you have suggestions or feedback.
+ 
  
