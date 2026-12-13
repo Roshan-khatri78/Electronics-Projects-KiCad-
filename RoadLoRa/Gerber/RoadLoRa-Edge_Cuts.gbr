@@ -1,0 +1,23 @@
+%TF.GenerationSoftware,KiCad,Pcbnew,10.0.3*%
+%TF.CreationDate,2026-12-13T18:41:45+05:45*%
+%TF.ProjectId,RoadLoRa,526f6164-4c6f-4526-912e-6b696361645f,rev?*%
+%TF.SameCoordinates,Original*%
+%TF.FileFunction,Profile,NP*%
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW 10.0.3) date 2026-12-13 18:41:45*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+%TA.AperFunction,Profile*%
+%ADD10C,0.050000*%
+%TD*%
+G04 APERTURE END LIST*
+D10*
+X54500000Y-89200000D02*
+X127800000Y-89200000D01*
+X127800000Y-141200000D01*
+X54500000Y-141200000D01*
+X54500000Y-89200000D01*
+M02*

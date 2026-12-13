@@ -1,0 +1,203 @@
+** Drc report for RoadLoRa.kicad_pcb **
+** Created on 2026-12-13T18:57:40 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 49 DRC violations **
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(106.6804 mm, 128.7680 mm): Pad P$1 [GND] of U6 on Front
+    @(106.6804 mm, 129.8680 mm): Pad P$2 [/GNSS_TX] of U6 on Front
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(106.6804 mm, 129.8680 mm): Pad P$2 [/GNSS_TX] of U6 on Front
+    @(106.6804 mm, 130.9680 mm): Pad P$3 [/GNSS_RX] of U6 on Front
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(106.6804 mm, 130.9680 mm): Pad P$3 [/GNSS_RX] of U6 on Front
+    @(106.6804 mm, 132.0680 mm): Pad P$4 [unconnected-(U6-4-1PPS-PadP$4)] of U6 on Front
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(106.6804 mm, 132.0680 mm): Pad P$4 [unconnected-(U6-4-1PPS-PadP$4)] of U6 on Front
+    @(106.6804 mm, 133.1680 mm): Pad P$5 [unconnected-(U6-5-ON/OFF-PadP$5)] of U6 on Front
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(106.6804 mm, 133.1680 mm): Pad P$5 [unconnected-(U6-5-ON/OFF-PadP$5)] of U6 on Front
+    @(106.6804 mm, 134.2680 mm): Pad P$6 [+3V3] of U6 on Front
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(106.6804 mm, 134.2680 mm): Pad P$6 [+3V3] of U6 on Front
+    @(106.6804 mm, 135.3680 mm): Pad P$7 [unconnected-(U6-7-NC-PadP$7)] of U6 on Front
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(106.6804 mm, 135.3680 mm): Pad P$7 [unconnected-(U6-7-NC-PadP$7)] of U6 on Front
+    @(106.6804 mm, 136.4680 mm): Pad P$8 [+3V3] of U6 on Front
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(106.6804 mm, 136.4680 mm): Pad P$8 [+3V3] of U6 on Front
+    @(106.6804 mm, 137.5680 mm): Pad P$9 [unconnected-(U6-9-NRESET-PadP$9)] of U6 on Front
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(116.3804 mm, 137.5680 mm): Pad P$10 [GND] of U6 on Front
+    @(116.3804 mm, 136.4680 mm): Pad P$11 [/ANT] of U6 on Front
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(116.3804 mm, 136.4680 mm): Pad P$11 [/ANT] of U6 on Front
+    @(116.3804 mm, 135.3680 mm): Pad P$12 [GND] of U6 on Front
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(116.3804 mm, 135.3680 mm): Pad P$12 [GND] of U6 on Front
+    @(116.3804 mm, 134.2680 mm): Pad P$13 [unconnected-(U6-13-NC-PadP$13)] of U6 on Front
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(116.3804 mm, 134.2680 mm): Pad P$13 [unconnected-(U6-13-NC-PadP$13)] of U6 on Front
+    @(116.3804 mm, 133.1680 mm): Pad P$14 [unconnected-(U6-14-VCC_RF-PadP$14)] of U6 on Front
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(116.3804 mm, 133.1680 mm): Pad P$14 [unconnected-(U6-14-VCC_RF-PadP$14)] of U6 on Front
+    @(116.3804 mm, 132.0680 mm): Pad P$15 [unconnected-(U6-15-RESERVED-PadP$15)] of U6 on Front
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(116.3804 mm, 132.0680 mm): Pad P$15 [unconnected-(U6-15-RESERVED-PadP$15)] of U6 on Front
+    @(116.3804 mm, 130.9680 mm): Pad P$16 [unconnected-(U6-16-SDA-PadP$16)] of U6 on Front
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(116.3804 mm, 130.9680 mm): Pad P$16 [unconnected-(U6-16-SDA-PadP$16)] of U6 on Front
+    @(116.3804 mm, 129.8680 mm): Pad P$17 [unconnected-(U6-17-SCL-PadP$17)] of U6 on Front
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(116.3804 mm, 129.8680 mm): Pad P$17 [unconnected-(U6-17-SCL-PadP$17)] of U6 on Front
+    @(116.3804 mm, 128.7680 mm): Pad P$18 [unconnected-(U6-18-RESERVED-PadP$18)] of U6 on Front
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(54.5000 mm, 89.2000 mm): Rectangle on Edge.Cuts
+    @(54.5000 mm, 133.1500 mm): Polygon on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(54.5000 mm, 89.2000 mm): Rectangle on Edge.Cuts
+    @(71.6000 mm, 89.2000 mm): Rectangle on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(54.5000 mm, 89.2000 mm): Rectangle on Edge.Cuts
+    @(100.8000 mm, 89.2000 mm): Rectangle on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(54.5000 mm, 89.2000 mm): Rectangle on Edge.Cuts
+    @(50.0400 mm, 139.8600 mm): Segment of J2 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(54.5000 mm, 89.2000 mm): Rectangle on Edge.Cuts
+    @(57.8600 mm, 133.7400 mm): Segment of J2 on F.Silkscreen
+[lib_footprint_mismatch]: Footprint 'HSOP-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.1mm_ThermalVias' does not match copy in library 'Package_SO'
+    Local override; warning
+    @(76.0450 mm, 113.2000 mm): Footprint U1
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(57.3000 mm, 136.1500 mm): PCB text 'VBAT' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(57.3000 mm, 138.2500 mm): PCB text 'GND' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(58.7000 mm, 130.5000 mm): PCB text 'IO2' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(58.7000 mm, 132.6500 mm): PCB text 'IO9' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(58.7500 mm, 125.7000 mm): PCB text '3v3' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(58.7500 mm, 128.2000 mm): PCB text 'GND' on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(54.8528 mm, 122.9994 mm): Polygon on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(71.6000 mm, 89.2000 mm): Rectangle on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(84.5500 mm, 96.7000 mm): Circle of U5 on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(105.5364 mm, 127.8726 mm): Circle of U6 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(102.5500 mm, 110.7000 mm): Rectangle on F.Silkscreen
+    @(105.1000 mm, 123.1500 mm): PCB text 'ROADLORA' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(71.6000 mm, 89.2000 mm): Rectangle on F.Silkscreen
+    @(89.3000 mm, 106.5400 mm): Segment of DZ2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(71.6000 mm, 89.2000 mm): Rectangle on F.Silkscreen
+    @(91.3000 mm, 106.5400 mm): Segment of DZ2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(54.5000 mm, 133.1500 mm): Polygon on F.Silkscreen
+    @(50.0400 mm, 136.3000 mm): Segment of J2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(54.5000 mm, 133.1500 mm): Polygon on F.Silkscreen
+    @(54.4000 mm, 137.3000 mm): Segment of J2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(54.5000 mm, 133.1500 mm): Polygon on F.Silkscreen
+    @(50.0400 mm, 139.8600 mm): Segment of J2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(54.5000 mm, 133.1500 mm): Polygon on F.Silkscreen
+    @(57.8600 mm, 133.7400 mm): Segment of J2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(54.5000 mm, 133.1500 mm): Polygon on F.Silkscreen
+    @(54.4000 mm, 136.3000 mm): Segment of J2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(56.6500 mm, 90.0600 mm): Segment of J1 on F.Silkscreen
+    @(57.2500 mm, 96.8800 mm): Reference field of J1
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(64.0500 mm, 110.2000 mm): Polygon of D2 on F.Silkscreen
+    @(63.9600 mm, 112.3600 mm): Segment of DZ1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(71.0000 mm, 121.3000 mm): Reference field of L1
+    @(68.5000 mm, 118.2500 mm): Rectangle on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(103.2387 mm, 131.7750 mm): Segment of C17 on F.Silkscreen
+    @(103.8500 mm, 125.5000 mm): Rectangle on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(103.5000 mm, 135.8000 mm): Reference field of C18
+    @(103.8500 mm, 125.5000 mm): Rectangle on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(103.2387 mm, 133.3150 mm): Segment of C18 on F.Silkscreen
+    @(103.8500 mm, 125.5000 mm): Rectangle on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(103.2387 mm, 134.7850 mm): Segment of C18 on F.Silkscreen
+    @(103.8500 mm, 125.5000 mm): Rectangle on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(103.5000 mm, 129.3600 mm): Reference field of C17
+    @(103.8500 mm, 125.5000 mm): Rectangle on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(103.2387 mm, 130.3050 mm): Segment of C17 on F.Silkscreen
+    @(103.8500 mm, 125.5000 mm): Rectangle on F.Silkscreen
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

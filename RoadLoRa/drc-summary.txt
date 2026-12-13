@@ -1,0 +1,19 @@
+﻿Board : RoadLoRa.kicad_pcb
+Time  : 2026-12-13 18:57
+Running DRC, please wait (can take a few minutes)...
+
+Found 49 DRC violations
+Found 0 unconnected pads
+Found 0 Footprint errors
+
+SUMMARY (sorted: real problems first)
+ Count  Kind     Type                     Meaning
+     5  CHECK    silk_edge_clearance      Not in my list, look at the details
+    17  IGNORE   silk_overlap             Silkscreen texts overlap (looks only)
+    16  IGNORE   solder_mask_bridge       Thin mask between pads, factory handles it
+     6  IGNORE   text_height              Text size outside the rule (looks only)
+     4  IGNORE   silk_over_copper         Silkscreen on a pad (looks only)
+     1  IGNORE   lib_footprint_mismatch   Footprint differs from library
+
+FIX = real problem | CLEAN = Tools > Cleanup Tracks & Vias | SETTING = Board Setup rule | IGNORE = cosmetic
+Nothing to show in detail.
