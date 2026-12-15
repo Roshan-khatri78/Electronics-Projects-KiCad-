@@ -1,0 +1,4 @@
+(version 1)
+(rule "tight_pads"
+  (condition "A.Reference == 'J3' || B.Reference == 'J3' || A.Reference == 'U5' || B.Reference == 'U5'")
+  (constraint clearance (min 0.2mm)))

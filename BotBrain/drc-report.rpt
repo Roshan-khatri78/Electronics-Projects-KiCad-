@@ -1,0 +1,158 @@
+** Drc report for BotBrain.kicad_pcb **
+** Created on 2026-12-15T13:19:35 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 37 DRC violations **
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1270 mm; actual 0.0000 mm)
+    Rule: netclass 'Default'; error
+    @(93.1650 mm, 76.6700 mm): Pad 5 [/SW_OUT] of Q1 on Front
+    @(90.6380 mm, 78.0570 mm): Pad 6 [<no net>] of Q1 on Front
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1270 mm; actual 0.0000 mm)
+    Rule: netclass 'Default'; error
+    @(93.1650 mm, 76.6700 mm): Pad 5 [/SW_OUT] of Q1 on Front
+    @(95.6920 mm, 78.0570 mm): Pad 7 [<no net>] of Q1 on Front
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4000 mm)
+    Rule: board setup constraints edge; error
+    @(79.2000 mm, 38.7800 mm): Rectangle on Edge.Cuts
+    @(80.8000 mm, 49.5000 mm): PTH pad SH1 [unconnected-(J8-SHIELD-PadSH1)] of M2A
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4000 mm)
+    Rule: board setup constraints edge; error
+    @(79.2000 mm, 38.7800 mm): Rectangle on Edge.Cuts
+    @(80.8000 mm, 63.0000 mm): PTH pad SH2 [unconnected-(J8-SHIELD__1-PadSH2)] of M2A
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: board setup constraints; error
+    @(121.7900 mm, 91.0000 mm): PTH pad 9 [GND] of U1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: board setup constraints; error
+    @(121.7900 mm, 92.3000 mm): PTH pad 9 [GND] of U1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: board setup constraints; error
+    @(121.7900 mm, 93.6000 mm): PTH pad 9 [GND] of U1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: board setup constraints; error
+    @(123.7000 mm, 91.0000 mm): PTH pad 9 [GND] of U1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: board setup constraints; error
+    @(123.7000 mm, 92.3000 mm): PTH pad 9 [GND] of U1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: board setup constraints; error
+    @(123.7000 mm, 93.6000 mm): PTH pad 9 [GND] of U1
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(93.1650 mm, 76.6700 mm): Pad 5 [/SW_OUT] of Q1 on Front
+    @(90.6380 mm, 78.0570 mm): Pad 6 [<no net>] of Q1 on Front
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(93.1650 mm, 76.6700 mm): Pad 5 [/SW_OUT] of Q1 on Front
+    @(95.6920 mm, 78.0570 mm): Pad 7 [<no net>] of Q1 on Front
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(161.3600 mm, 113.3300 mm): Track [<no net>] on Front, length 0.0900 mm
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(118.4625 mm, 87.7000 mm): Via [GND] on Front - Back
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(171.2000 mm, 60.0000 mm): Via [/M1_OUTA] on Front - Back
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(170.0500 mm, 107.8500 mm): Track [/IO9] on Front, length 7.9550 mm
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(98.2500 mm, 53.9000 mm): Via [/VBAT] on Front - Back
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(98.2500 mm, 52.9000 mm): Via [/VBAT] on Front - Back
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(104.3250 mm, 48.9000 mm): Via [/VBAT] on Front - Back
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(124.0000 mm, 56.9250 mm): Track [Net-(U5-EN)] on Front, length 0.0354 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(110.4250 mm, 44.7350 mm): Track [/M2_OUTA] on Front, length 4.0093 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(132.3750 mm, 61.6250 mm): Track [/M2_INA] on Front, length 0.0354 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(147.4960 mm, 68.9960 mm): Track [/IO2] on Back, length 0.0651 mm
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(79.2000 mm, 38.7800 mm): Rectangle on Edge.Cuts
+    @(70.8950 mm, 82.4693 mm): Segment of J2 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(79.2000 mm, 38.7800 mm): Rectangle on Edge.Cuts
+    @(89.0950 mm, 66.9693 mm): Segment of J2 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(79.2000 mm, 38.7800 mm): Rectangle on Edge.Cuts
+    @(169.3500 mm, 64.1500 mm): Segment of M1A on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(79.2000 mm, 38.7800 mm): Rectangle on Edge.Cuts
+    @(187.5500 mm, 48.6500 mm): Segment of M1A on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(79.2000 mm, 38.7800 mm): Rectangle on Edge.Cuts
+    @(70.8500 mm, 100.3500 mm): Segment of J1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(79.2000 mm, 38.7800 mm): Rectangle on Edge.Cuts
+    @(89.0500 mm, 84.8500 mm): Segment of J1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(79.2000 mm, 38.7800 mm): Rectangle on Edge.Cuts
+    @(70.4500 mm, 64.0000 mm): Segment of M2A on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(79.2000 mm, 38.7800 mm): Rectangle on Edge.Cuts
+    @(88.6500 mm, 48.5000 mm): Segment of M2A on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(79.2000 mm, 38.7800 mm): Rectangle on Edge.Cuts
+    @(127.1250 mm, 38.7650 mm): Reference field of U5
+[holes_co_located]: Drilled holes co-located
+    Local override; warning
+    @(171.2000 mm, 60.0000 mm): PTH pad 1 [/M1_OUTA] of M1A
+    @(171.2000 mm, 60.0000 mm): Via [/M1_OUTA] on Front - Back
+[holes_co_located]: Drilled holes co-located
+    Local override; warning
+    @(171.2000 mm, 60.0000 mm): PTH pad 1 [/M1_OUTA] of M1A
+    @(171.2000 mm, 60.0000 mm): Via [/M1_OUTA] on Front - Back
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(93.1650 mm, 77.6520 mm): Reference field of Q1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(116.2000 mm, 75.7500 mm): Reference field of F1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(123.5500 mm, 47.1000 mm): Circle of U5 on F.Silkscreen
+
+** Found 3 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(78.2000 mm, 37.2000 mm): Zone [GND] on Front, priority 1
+    @(78.2000 mm, 37.2000 mm): Zone [GND] on Front, priority 1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(78.2000 mm, 37.2000 mm): Zone [GND] on Front, priority 1
+    @(78.2000 mm, 37.2000 mm): Zone [GND] on Front, priority 1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(84.0740 mm, 57.4040 mm): Zone [/M2_OUTB] on Back, priority 3
+    @(86.8000 mm, 59.8500 mm): PTH pad 2 [/M2_OUTB] of M2A
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

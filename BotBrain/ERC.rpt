@@ -1,0 +1,31 @@
+ERC report (2026-12-15T08:49:08, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+[footprint_link_issues]: The current configuration does not include the footprint library 'XT60PW-M'
+    ; warning
+    @(7950 mils, 9150 mils): Symbol J1 [XT60PW-M]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(8700 mils, 7350 mils): Symbol Q1 [NVMFS5A140PLZWFT1G]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(8700 mils, 8950 mils): Symbol F1 [178.6165.0001]
+[footprint_link_issues]: The current configuration does not include the footprint library 'XT60PW-M'
+    ; warning
+    @(10750 mils, 9150 mils): Symbol J2 [XT60PW-M]
+[footprint_link_issues]: The current configuration does not include the footprint library 'XT60PW-M'
+    ; warning
+    @(12800 mils, 5800 mils): Symbol J8 [XT60PW-M]
+[footprint_link_issues]: The current configuration does not include the footprint library 'XT60PW-M'
+    ; warning
+    @(12850 mils, 4600 mils): Symbol J7 [XT60PW-M]
+
+ ** ERC messages: 6  Errors 0  Warnings 6
+
+ ** Ignored checks:
+    - Input Power pin not driven by any Output Power pins
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

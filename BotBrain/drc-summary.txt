@@ -1,0 +1,54 @@
+==============================================================================
+ BotBrain.kicad_pcb  -  DRC  -  2026-12-15 19:55
+==============================================================================
+ RESULT: ALL CLEAR. Nothing real to fix. 
+ Since last run: 6 fixed, 1 new, 23 still there
+
+ FIX     real problem   0  
+ CLEAN   tidy up       0  
+ SETTING board rule    0  
+ CHECK   look at it    0  
+ IGNORE  cosmetic     24  ##############################
+
+
+------------------------------------------------------------------------------
+ IGNORE  lib_footprint_mismatch (1)  Footprint differs from library (looks only)
+  how to fix: Cosmetic.
+  #1  Footprint U1 (NEW)
+
+------------------------------------------------------------------------------
+ IGNORE  silk_edge_clearance (9)  Silkscreen near the edge (looks only)
+  how to fix: Cosmetic. Move the text if you care.
+  #1  board outline  <->  Segment of J2 on F.Silkscreen (still there)
+  #2  board outline  <->  Segment of J2 on F.Silkscreen (still there)
+  #3  board outline  <->  Segment of M1A on F.Silkscreen (still there)
+  #4  board outline  <->  Segment of M1A on F.Silkscreen (still there)
+  #5  board outline  <->  Segment of J1 on F.Silkscreen (still there)
+  #6  board outline  <->  Segment of J1 on F.Silkscreen (still there)
+  #7  board outline  <->  Segment of M2A on F.Silkscreen (still there)
+  #8  board outline  <->  Segment of M2A on F.Silkscreen (still there)
+  #9  board outline  <->  Reference field of U5 (still there)
+
+------------------------------------------------------------------------------
+ IGNORE  silk_over_copper (3)  Silkscreen on a pad (looks only)
+  how to fix: Cosmetic.
+  #1  Reference field of Q1 (still there)
+  #2  Reference field of F1 (still there)
+  #3  Circle of U5 on F.Silkscreen (still there)
+
+------------------------------------------------------------------------------
+ IGNORE  text_height (11)  Text size (looks only)
+  how to fix: Cosmetic.
+  #1  PCB text 'DESIGNED FOR ROBORWAR BOT
+       conceptual*' on F.Silkscreen (x=150.6 y=90.0) (still there)
+  #2  PCB text 'WEAPON_SIG' on F.Silkscreen (x=169.0 y=89.5) (still there)
+  #3  PCB text 'CRSF_TX' on F.Silkscreen   near J5 (still there)
+  #4  PCB text 'CRSF_RX' on F.Silkscreen   near J5 (still there)
+  #5  PCB text 'GND' on F.Silkscreen   near J6 (still there)
+  #6  PCB text '+3V3' on F.Silkscreen   near J4 M1A (still there)
+  #7  PCB text 'GND' on F.Silkscreen   near J4 (still there)
+  #8  PCB text '+5V' on F.Silkscreen   near J5 (still there)
+  #9  PCB text 'GND' on F.Silkscreen   near J5 J6 (still there)
+  #10 PCB text 'IO2' on F.Silkscreen   near J4 (still there)
+  #11 PCB text 'IO9' on F.Silkscreen   near J4 J5 (still there)
+
