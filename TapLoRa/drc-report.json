@@ -1,0 +1,329 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-17T10:51:38",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.3",
+    "schematic_parity": [],
+    "source": "TapLoRa.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone [GND] on Front, priority 0",
+                    "pos": {
+                        "x": 69.25,
+                        "y": 60.5
+                    },
+                    "uuid": "ebb2140a-ae9b-4ddd-91ff-cf57ba720990"
+                },
+                {
+                    "description": "Zone [GND] on Front, priority 0",
+                    "pos": {
+                        "x": 69.25,
+                        "y": 60.5
+                    },
+                    "uuid": "ebb2140a-ae9b-4ddd-91ff-cf57ba720990"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Thermal relief connection to zone incomplete (layer Front; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on Front, priority 0",
+                    "pos": {
+                        "x": 69.25,
+                        "y": 60.5
+                    },
+                    "uuid": "ebb2140a-ae9b-4ddd-91ff-cf57ba720990"
+                },
+                {
+                    "description": "Pad 2 [GND] of U1 on Front",
+                    "pos": {
+                        "x": 117.6875,
+                        "y": 129.2875
+                    },
+                    "uuid": "7c941ef6-6042-4196-87e8-2525d741ac5b"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer Front; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on Front, priority 0",
+                    "pos": {
+                        "x": 69.25,
+                        "y": 60.5
+                    },
+                    "uuid": "ebb2140a-ae9b-4ddd-91ff-cf57ba720990"
+                },
+                {
+                    "description": "Pad 1 [GND] of U4 on Front",
+                    "pos": {
+                        "x": 114.745,
+                        "y": 61.79
+                    },
+                    "uuid": "678d8e0b-9331-4c40-b833-09f876057791"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer Front; 2 spokes connected to isolated island)",
+            "items": [
+                {
+                    "description": "Zone [GND] on Front, priority 0",
+                    "pos": {
+                        "x": 69.25,
+                        "y": 60.5
+                    },
+                    "uuid": "ebb2140a-ae9b-4ddd-91ff-cf57ba720990"
+                },
+                {
+                    "description": "PTH pad 6 [GND] of J4",
+                    "pos": {
+                        "x": 77.95,
+                        "y": 86.71
+                    },
+                    "uuid": "03ee6ddf-de34-4c5c-b7ca-d2b9d616052b"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer Front; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on Front, priority 0",
+                    "pos": {
+                        "x": 69.25,
+                        "y": 60.5
+                    },
+                    "uuid": "ebb2140a-ae9b-4ddd-91ff-cf57ba720990"
+                },
+                {
+                    "description": "Pad 2 [GND] of U3 on Front",
+                    "pos": {
+                        "x": 147.7,
+                        "y": 115.25
+                    },
+                    "uuid": "59996490-9549-4751-9bdc-3e5687ec41c7"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Rectangle on Edge.Cuts",
+                    "pos": {
+                        "x": 75.9,
+                        "y": 60.7
+                    },
+                    "uuid": "5f7b9d7d-8b1f-4853-97d6-05bfea48a047"
+                },
+                {
+                    "description": "Segment of J1 on F.Silkscreen",
+                    "pos": {
+                        "x": 112.7275,
+                        "y": 139.9375
+                    },
+                    "uuid": "7b4ae3b0-dff3-480a-9b71-aafe8b35067b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Rectangle on Edge.Cuts",
+                    "pos": {
+                        "x": 75.9,
+                        "y": 60.7
+                    },
+                    "uuid": "5f7b9d7d-8b1f-4853-97d6-05bfea48a047"
+                },
+                {
+                    "description": "Segment of J1 on F.Silkscreen",
+                    "pos": {
+                        "x": 120.6475,
+                        "y": 141.5975
+                    },
+                    "uuid": "1041716a-afd6-4626-8fef-4eb48d7a7c55"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Rectangle on Edge.Cuts",
+                    "pos": {
+                        "x": 75.9,
+                        "y": 60.7
+                    },
+                    "uuid": "5f7b9d7d-8b1f-4853-97d6-05bfea48a047"
+                },
+                {
+                    "description": "Polygon of U4 on F.Silkscreen",
+                    "pos": {
+                        "x": 114.295,
+                        "y": 61.025
+                    },
+                    "uuid": "83f758a1-aa13-4771-a2bd-3d4e059d1f2f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Footprint 'ESP32-S3-WROOM-1' does not match copy in library 'RF_Module'",
+            "items": [
+                {
+                    "description": "Footprint U4",
+                    "pos": {
+                        "x": 123.495,
+                        "y": 67.05
+                    },
+                    "uuid": "551516b0-c622-4621-a28e-9ea460829c38"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.3mm_ThermalVias' does not match copy in library 'Package_SO'",
+            "items": [
+                {
+                    "description": "Footprint U2",
+                    "pos": {
+                        "x": 131.815,
+                        "y": 125.725
+                    },
+                    "uuid": "ddcc2a30-a9b2-49ea-bf18-1a7ed6f0beb2"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of U4",
+                    "pos": {
+                        "x": 112.995,
+                        "y": 78.45
+                    },
+                    "uuid": "578fd801-fb17-4ede-97f8-3fe16696ca8f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of J5",
+                    "pos": {
+                        "x": 126.35,
+                        "y": 89.3
+                    },
+                    "uuid": "9e5b3087-d362-4bfa-9f8f-d1396ea51bc3"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of R9",
+                    "pos": {
+                        "x": 110.9,
+                        "y": 77.07
+                    },
+                    "uuid": "24d3b2ce-3166-4882-91d6-67714f29a518"
+                },
+                {
+                    "description": "Segment of R8 on F.Silkscreen",
+                    "pos": {
+                        "x": 110.172936,
+                        "y": 76.5
+                    },
+                    "uuid": "2c2daac6-721e-4fda-860a-9364fa0c98af"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of D1 on F.Silkscreen",
+                    "pos": {
+                        "x": 139.0,
+                        "y": 132.365
+                    },
+                    "uuid": "022442f2-3b38-444d-a713-53c7cd191868"
+                },
+                {
+                    "description": "Reference field of R2",
+                    "pos": {
+                        "x": 138.25,
+                        "y": 131.95
+                    },
+                    "uuid": "66f4a8e0-07c6-46a6-adf9-4ede5f5a07df"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        }
+    ]
+}

@@ -1,0 +1,33 @@
+==============================================================================
+ TapLoRa.kicad_pcb  -  DRC  -  2026-12-17 10:51
+==============================================================================
+ RESULT: 1 REAL PROBLEM TO FIX 
+ Since last run: 0 fixed, 0 new, 14 still there
+
+ FIX     real problem   1  ###
+ CLEAN   tidy up       0  
+ SETTING board rule    0  
+ CHECK   look at it    4  #############
+ IGNORE  cosmetic      9  ##############################
+
+
+------------------------------------------------------------------------------
+ FIX     unconnected_items (1)  A connection is missing (unrouted)
+  how to fix: Route the missing connection. For a zone: press B to refill, and make sure the pour really touches the pad.
+  #1  zone GND Front (x=69.2 y=60.5)  <->  zone GND Front (x=69.2 y=60.5) (still there)
+
+  GAP 1 (GND) cut off: C7.2, R7.1, RST.2
+        Via 1: X 105.5  Y 71.0   (2.7 mm right of RST.2)
+        Via 2: X 99.5  Y 73.5   (3.8 mm below RST.1)
+        set both to GND, join with a 6.5 mm track on B.Cu, press B, save
+
+------------------------------------------------------------------------------
+ CHECK   starved_thermal (4)  Not in my list, look at the details
+  how to fix: Look at the items.
+  #1  zone GND Front (x=69.2 y=60.5)  <->  U1.2 (GND) (still there)
+  #2  zone GND Front (x=69.2 y=60.5)  <->  U4.1 (GND) (still there)
+  #3  zone GND Front (x=69.2 y=60.5)  <->  J4.6 (GND) (still there)
+  #4  zone GND Front (x=69.2 y=60.5)  <->  U3.2 (GND) (still there)
+
+ (9 cosmetic/other items hidden. Type: check all  to see them.)
+
