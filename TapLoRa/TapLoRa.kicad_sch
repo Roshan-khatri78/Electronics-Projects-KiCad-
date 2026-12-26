@@ -1,7 +1,7 @@
 (kicad_sch
-	(version 20260306)
+	(version 20261130)
 	(generator "eeschema")
-	(generator_version "10.0")
+	(generator_version "11.0")
 	(uuid "e21943a0-d15f-4867-ae9f-4b1c25392485")
 	(paper "A3")
 	(title_block
@@ -2181,6 +2181,7 @@
 					)
 				)
 			)
+			(symbol "DM-OLED096-636_1_1")
 			(embedded_fonts no)
 		)
 		(symbol "Device:Battery_Cell"
@@ -3389,6 +3390,7 @@
 					)
 				)
 			)
+			(symbol "MountingHole_1_1")
 			(embedded_fonts no)
 		)
 		(symbol "PCM_Diode_Schottky_AKL:SS34"
@@ -6189,6 +6191,7 @@
 					)
 				)
 			)
+			(symbol "SW_Push_1_1")
 			(embedded_fonts no)
 		)
 		(symbol "Timer_RTC:DS3231MZ"
@@ -7184,6 +7187,7 @@
 					)
 				)
 			)
+			(symbol "PWR_FLAG_1_1")
 			(embedded_fonts no)
 		)
 	)
@@ -7283,7 +7287,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
+				(thickness 0.1588)
 				(bold yes)
 				(color 44 50 255 1)
 			)
@@ -7296,7 +7300,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
+				(thickness 0.1588)
 				(bold yes)
 			)
 		)
@@ -7308,7 +7312,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
+				(thickness 0.1588)
 				(bold yes)
 				(color 70 255 45 1)
 			)
@@ -7321,7 +7325,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
+				(thickness 0.1588)
 				(bold yes)
 				(color 185 255 27 1)
 			)
@@ -7410,7 +7414,7 @@
 		(uuid "a50d89b4-1625-4fca-90cd-646341f768b6")
 	)
 	(junction
-		(at 96.52 156.21)
+		(at 96.52 160.02)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cab94d95-fc67-4dc4-ad08-d5c44cac0ea7")
@@ -7581,7 +7585,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 153.67) (xy 96.52 156.21)
+			(xy 96.52 151.13) (xy 96.52 160.02)
 		)
 		(stroke
 			(width 0)
@@ -7711,7 +7715,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 156.21) (xy 99.06 156.21)
+			(xy 96.52 160.02) (xy 99.06 160.02)
 		)
 		(stroke
 			(width 0)
@@ -7728,16 +7732,6 @@
 			(type default)
 		)
 		(uuid "532e46e8-c978-4cd4-a83b-ac920f97e2d7")
-	)
-	(wire
-		(pts
-			(xy 83.82 151.13) (xy 83.82 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "57683e41-0f90-4398-bb57-36a82cc7b4ba")
 	)
 	(wire
 		(pts
@@ -7771,7 +7765,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 156.21) (xy 96.52 162.56)
+			(xy 96.52 160.02) (xy 96.52 162.56)
 		)
 		(stroke
 			(width 0)
@@ -7861,7 +7855,7 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 146.05) (xy 83.82 146.05)
+			(xy 95.25 146.05) (xy 96.52 146.05)
 		)
 		(stroke
 			(width 0)
@@ -7878,16 +7872,6 @@
 			(type default)
 		)
 		(uuid "94fedb72-db8c-4eab-9236-048858b73239")
-	)
-	(wire
-		(pts
-			(xy 83.82 153.67) (xy 96.52 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "95ccb9b3-f0cc-48aa-b815-05fe4c61d9e8")
 	)
 	(wire
 		(pts
@@ -8034,7 +8018,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
+				(thickness 0.1588)
 				(bold yes)
 			)
 			(justify left bottom)
@@ -8046,7 +8030,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
+				(thickness 0.1588)
 				(bold yes)
 			)
 			(justify right bottom)
@@ -8058,7 +8042,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
+				(thickness 0.1588)
 				(bold yes)
 			)
 			(justify right bottom)
@@ -8100,7 +8084,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
+				(thickness 0.1588)
 				(bold yes)
 			)
 			(justify right bottom)
@@ -8162,7 +8146,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
+				(thickness 0.1588)
 				(bold yes)
 			)
 			(justify right bottom)
@@ -8174,7 +8158,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
+				(thickness 0.1588)
 				(bold yes)
 			)
 			(justify right bottom)
@@ -8226,7 +8210,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
+				(thickness 0.1588)
 				(bold yes)
 			)
 			(justify right bottom)
@@ -8238,7 +8222,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
+				(thickness 0.1588)
 				(bold yes)
 			)
 			(justify right bottom)
@@ -8250,7 +8234,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
+				(thickness 0.1588)
 				(bold yes)
 			)
 			(justify left bottom)
@@ -8272,7 +8256,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
+				(thickness 0.1588)
 				(bold yes)
 			)
 			(justify right bottom)
@@ -8314,7 +8298,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
+				(thickness 0.1588)
 				(bold yes)
 			)
 			(justify left bottom)
@@ -8336,7 +8320,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
+				(thickness 0.1588)
 				(bold yes)
 			)
 			(justify left bottom)
@@ -8348,7 +8332,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
+				(thickness 0.1588)
 				(bold yes)
 			)
 			(justify left bottom)
@@ -8360,7 +8344,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
+				(thickness 0.1588)
 				(bold yes)
 			)
 			(justify right bottom)
@@ -8382,7 +8366,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
+				(thickness 0.1588)
 				(bold yes)
 			)
 			(justify left bottom)
@@ -8394,7 +8378,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
+				(thickness 0.1588)
 				(bold yes)
 			)
 			(justify right bottom)
@@ -8406,7 +8390,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
+				(thickness 0.1588)
 				(bold yes)
 			)
 			(justify left bottom)
@@ -8428,7 +8412,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
+				(thickness 0.1588)
 				(bold yes)
 			)
 			(justify right bottom)
@@ -8440,7 +8424,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
+				(thickness 0.1588)
 				(bold yes)
 			)
 			(justify right bottom)
@@ -8452,7 +8436,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
+				(thickness 0.1588)
 				(bold yes)
 			)
 			(justify right bottom)
@@ -8474,7 +8458,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
+				(thickness 0.1588)
 				(bold yes)
 			)
 			(justify right bottom)
@@ -8486,7 +8470,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
+				(thickness 0.1588)
 				(bold yes)
 			)
 			(justify right bottom)
@@ -8538,7 +8522,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
+				(thickness 0.1588)
 				(bold yes)
 			)
 			(justify right bottom)
@@ -8570,7 +8554,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
+				(thickness 0.1588)
 				(bold yes)
 			)
 			(justify left bottom)
@@ -8592,7 +8576,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
+				(thickness 0.1588)
 				(bold yes)
 			)
 			(justify right bottom)
@@ -8624,7 +8608,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
+				(thickness 0.1588)
 				(bold yes)
 			)
 			(justify left bottom)
@@ -8636,7 +8620,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
+				(thickness 0.1588)
 				(bold yes)
 			)
 			(justify left bottom)
@@ -8668,7 +8652,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
+				(thickness 0.1588)
 				(bold yes)
 			)
 			(justify right bottom)
@@ -8710,7 +8694,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
+				(thickness 0.1588)
 				(bold yes)
 			)
 			(justify left bottom)
@@ -8752,7 +8736,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
+				(thickness 0.1588)
 				(bold yes)
 			)
 			(justify right bottom)
@@ -8774,7 +8758,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
+				(thickness 0.1588)
 				(bold yes)
 			)
 			(justify right bottom)
@@ -8786,7 +8770,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
+				(thickness 0.1588)
 				(bold yes)
 			)
 			(justify left bottom)
@@ -8798,7 +8782,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
+				(thickness 0.1588)
 				(bold yes)
 			)
 			(justify right bottom)
@@ -8810,7 +8794,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
+				(thickness 0.1588)
 				(bold yes)
 			)
 			(justify right bottom)
@@ -10054,7 +10038,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 106.68 156.21 270)
+		(at 106.68 160.02 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10065,7 +10049,7 @@
 		(fields_autoplaced yes)
 		(uuid "1e628989-83e6-4183-8084-916f1d65c5c8")
 		(property "Reference" "#PWR064"
-			(at 102.87 156.21 0)
+			(at 102.87 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10076,7 +10060,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 109.855 156.2099 90)
+			(at 109.855 160.0199 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10087,7 +10071,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 106.68 156.21 0)
+			(at 106.68 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10098,7 +10082,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 106.68 156.21 0)
+			(at 106.68 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10109,7 +10093,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 106.68 156.21 0)
+			(at 106.68 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10289,7 +10273,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148W")
-		(at 102.87 156.21 180)
+		(at 102.87 160.02 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10300,7 +10284,7 @@
 		(fields_autoplaced yes)
 		(uuid "21867384-dc50-473d-869e-b159327032a2")
 		(property "Reference" "D4"
-			(at 102.87 149.86 0)
+			(at 102.87 153.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10310,7 +10294,7 @@
 			)
 		)
 		(property "Value" "1N4148W"
-			(at 102.87 152.4 0)
+			(at 102.87 156.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10320,7 +10304,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 102.87 151.765 0)
+			(at 102.87 155.575 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10331,7 +10315,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/85748/1n4148w.pdf"
-			(at 102.87 156.21 0)
+			(at 102.87 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10342,7 +10326,7 @@
 			)
 		)
 		(property "Description" "75V 0.15A Fast Switching Diode, SOD-123"
-			(at 102.87 156.21 0)
+			(at 102.87 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10353,7 +10337,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 102.87 156.21 0)
+			(at 102.87 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10364,7 +10348,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 102.87 156.21 0)
+			(at 102.87 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13377,7 +13361,7 @@
 	)
 	(symbol
 		(lib_id "Device:Buzzer")
-		(at 86.36 148.59 0)
+		(at 99.06 148.59 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13388,7 +13372,7 @@
 		(fields_autoplaced yes)
 		(uuid "62d8013f-0110-46a8-a459-4503a3244679")
 		(property "Reference" "BZ1"
-			(at 90.17 147.3199 0)
+			(at 102.87 147.3199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13399,7 +13383,7 @@
 			)
 		)
 		(property "Value" "Buzzer"
-			(at 90.17 149.8599 0)
+			(at 102.87 149.8599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13410,7 +13394,7 @@
 			)
 		)
 		(property "Footprint" "Buzzer_Beeper:Buzzer_12x9.5RM7.6"
-			(at 85.725 146.05 90)
+			(at 98.425 146.05 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13421,7 +13405,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 85.725 146.05 90)
+			(at 98.425 146.05 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13432,7 +13416,7 @@
 			)
 		)
 		(property "Description" "Buzzer, polarized"
-			(at 86.36 148.59 0)
+			(at 99.06 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19863,7 +19847,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 82.55 146.05 0)
+		(at 95.25 146.05 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19874,7 +19858,7 @@
 		(fields_autoplaced yes)
 		(uuid "f3e6338e-52c5-4ca2-8502-2e74d05ba0b2")
 		(property "Reference" "#PWR067"
-			(at 82.55 149.86 0)
+			(at 95.25 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19885,7 +19869,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 82.55 140.97 0)
+			(at 95.25 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19895,7 +19879,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 82.55 146.05 0)
+			(at 95.25 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19906,7 +19890,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 82.55 146.05 0)
+			(at 95.25 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19917,7 +19901,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 82.55 146.05 0)
+			(at 95.25 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
